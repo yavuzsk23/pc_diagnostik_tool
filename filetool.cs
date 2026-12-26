@@ -10,7 +10,7 @@ class Program
         Application.EnableVisualStyles();
 
         Form form = new Form();
-        form.Text = "PC diagnostic Tool;
+        form.Text = "PC Diagnostic Tool;
         form.Width = 500;
         form.Height = 350;
 
