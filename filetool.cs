@@ -19,7 +19,7 @@ class Program
         form.Controls.Add(info);
 
         info.Items.Add("OS: " + Environment.OSVersion);
-        info.Items.Add("PC name: " + Environment.MachineName);
+        info.Items.Add("PC Name: " + Environment.MachineName);
         info.Items.Add("CPU Cores: " + Environment.ProcessorCount);
         info.Items.Add("RAM: " +
             (GC.GetGCMemoryInfo().TotalAvailableMemoryBytes / 1024 / 1024) + " MB");
