@@ -27,7 +27,7 @@ class Program
         foreach (DriveInfo drive in DriveInfo.GetDrives())
         {
             if (drive.IsReady)
-                info.Items.Add(drive.Name + " free Space " +
+                info.Items.Add(drive.Name + " Free Space " +
                     (drive.AvailableFreeSpace / 1024 / 1024 / 1024) + " GB");
         }
 
