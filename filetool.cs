@@ -18,7 +18,7 @@ class Program
         info.Dock = DockStyle.Fill;
         form.Controls.Add(info);
 
-        info.Items.Add("OS: " + Environment.OSVersion);
+        info.Items.Add("OS " + Environment.OSVersion);
         info.Items.Add("PC Name: " + Environment.MachineName);
         info.Items.Add("CPU Cores: " + Environment.ProcessorCount);
         info.Items.Add("RAM: " +
